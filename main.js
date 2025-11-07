@@ -14,7 +14,8 @@ const camera = new THREE.PerspectiveCamera(
     0.2,
     1000
 );
-camera.position.set(0, -5.5, 3);
+camera.position.set(0, -1.5, -0.7);
+// camera.lookAt(0, 0, -10);
 
 // Renderer setup
 const renderer = new THREE.WebGLRenderer({ antialias: true });
@@ -37,8 +38,8 @@ document.getElementById('canvas-container').appendChild(cssRenderer.domElement);
 const controls = new OrbitControls(camera, renderer.domElement);
 controls.enableDamping = true;
 controls.dampingFactor = 0.05;
-controls.minDistance = -10;
-controls.maxDistance = 10;
+controls.minDistance = -100;
+controls.maxDistance = 100;
 controls.maxPolarAngle = Math.PI / 2;
 
 // Lighting
@@ -424,7 +425,7 @@ iframeWrapper.addEventListener('mouseleave', () => {
 });
 
 // Position laptop group
-laptopGroup.position.y = -0.46;
+laptopGroup.position.y = 0;
 
 // Hide loading screen after a brief delay
 setTimeout(() => {
@@ -435,7 +436,7 @@ setTimeout(() => {
 // Floating animation for laptop
 let time = 0;
 function animateLaptop() {
-    laptopGroup.position.y = -0.46;
+    laptopGroup.position.y = 0;
     laptopGroup.rotation.y = 0;
 }
 
