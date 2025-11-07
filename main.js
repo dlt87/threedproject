@@ -14,7 +14,7 @@ const camera = new THREE.PerspectiveCamera(
     0.2,
     1000
 );
-camera.position.set(0, -1.5, -0.7);
+camera.position.set(0, -1.4, -0.7);
 // camera.lookAt(0, 0, -10);
 
 // Renderer setup
